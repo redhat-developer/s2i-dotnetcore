@@ -8,8 +8,6 @@ The images support OpenShift [source-to-image](https://github.com/openshift/sour
 
 | Version | OS | Documentation
 |--|--|--|
-| 8.0 | UBI 8         | [SDK image](8.0/build/README.md) <br/> [Runtime image](8.0/runtime/README.md)
-| 9.0 | UBI 8         | [SDK image](9.0/build/README.md) <br/> [Runtime image](9.0/runtime/README.md)
 | 10.0 | UBI 9         | [SDK image](10.0/build/README.md) <br/> [ASP.NET Core image](10.0/aspnet/README.md) <br/> [Runtime image](10.0/runtime/README.md)
 | 11.0 | UBI 9         | [SDK image](11.0/build/README.md) <br/> [ASP.NET Core image](11.0/aspnet/README.md) <br/> [Runtime image](11.0/runtime/README.md)
 
@@ -27,6 +25,8 @@ The images support OpenShift [source-to-image](https://github.com/openshift/sour
 | 5.0 | UBI 8, CentOS 7,  <br/> Fedora | [SDK image](5.0/build/README.md) <br/> [Runtime image](5.0/runtime/README.md)
 | 6.0 | UBI 8, Fedora | [SDK image](6.0/build/README.md) <br/> [Runtime image](6.0/runtime/README.md)
 | 7.0 | UBI 8, Fedora | [SDK image](7.0/build/README.md) <br/> [Runtime image](7.0/runtime/README.md)
+| 8.0 | UBI 8 | [SDK image](8.0/build/README.md) <br/> [Runtime image](8.0/runtime/README.md)
+| 9.0 | UBI 8 | [SDK image](9.0/build/README.md) <br/> [Runtime image](9.0/runtime/README.md)
 
 Building
 ----------------
@@ -35,7 +35,7 @@ You can build (and test) the images by executing the `build.sh` script and pass 
 
 ```
 $ git clone https://github.com/redhat-developer/s2i-dotnetcore.git
-$ ./build.sh --ci 8.0 9.0 10.0 11.0
+$ ./build.sh --ci 10.0 11.0
 ```
 
 To override the default basis of the image, you can use the `--base-os` argument. For example: `--base-os fedora` or `--base-os rhel8`.
