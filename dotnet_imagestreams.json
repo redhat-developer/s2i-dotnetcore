@@ -136,7 +136,7 @@
                             "openshift.io/provider-display-name": "Red Hat, Inc.",
                             "description": "Build and run .NET 9.0 applications on UBI 8. For more information about using this builder image, including OpenShift considerations, see https://github.com/redhat-developer/s2i-dotnetcore/tree/main/9.0/build/README.md.",
                             "iconClass": "icon-dotnet",
-                            "tags": "builder,dotnet",
+                            "tags": "builder,dotnet,hidden",
                             "version": "9.0",
                             "supports": "dotnet,dotnet:9.0",
                             "sampleRepo": "https://github.com/redhat-developer/s2i-dotnetcore-ex",
@@ -180,7 +180,7 @@
                             "openshift.io/provider-display-name": "Red Hat, Inc.",
                             "description": "Build and run .NET 8.0 applications on UBI 8. For more information about using this builder image, including OpenShift considerations, see https://github.com/redhat-developer/s2i-dotnetcore/tree/main/8.0/build/README.md.",
                             "iconClass": "icon-dotnet",
-                            "tags": "builder,dotnet",
+                            "tags": "builder,dotnet,hidden",
                             "version": "8.0",
                             "supports": "dotnet,dotnet:8.0",
                             "sampleRepo": "https://github.com/redhat-developer/s2i-dotnetcore-ex",
@@ -332,7 +332,7 @@
                             "openshift.io/provider-display-name": "Red Hat, Inc.",
                             "description": "Base image for running .NET 9.0 applications on UBI 8. For more information, see https://github.com/redhat-developer/s2i-dotnetcore/tree/main/9.0/runtime/README.md.",
                             "iconClass": "icon-dotnet",
-                            "tags": "dotnet-runtime",
+                            "tags": "dotnet-runtime,hidden",
                             "version": "9.0",
                             "supports": "dotnet-runtime,dotnet-runtime:9.0"
                         },
@@ -370,7 +370,7 @@
                             "openshift.io/provider-display-name": "Red Hat, Inc.",
                             "description": "Base image for running .NET 8.0 applications on UBI 8. For more information, see https://github.com/redhat-developer/s2i-dotnetcore/tree/main/8.0/runtime/README.md.",
                             "iconClass": "icon-dotnet",
-                            "tags": "dotnet-runtime",
+                            "tags": "dotnet-runtime,hidden",
                             "version": "8.0",
                             "supports": "dotnet-runtime,dotnet-runtime:8.0"
                         },
@@ -516,7 +516,7 @@
                             "openshift.io/provider-display-name": "Red Hat, Inc.",
                             "description": "Base image for running ASP.NET Core 9.0 applications on UBI 8. For more information, see https://github.com/redhat-developer/s2i-dotnetcore/tree/main/9.0/runtime/README.md.",
                             "iconClass": "icon-dotnet",
-                            "tags": "dotnet-aspnet",
+                            "tags": "dotnet-aspnet,hidden",
                             "version": "9.0",
                             "supports": "dotnet-aspnet,dotnet-aspnet:9.0"
                         },
@@ -554,7 +554,7 @@
                             "openshift.io/provider-display-name": "Red Hat, Inc.",
                             "description": "Base image for running ASP.NET Core 8.0 applications on UBI 8. For more information, see https://github.com/redhat-developer/s2i-dotnetcore/tree/main/8.0/runtime/README.md.",
                             "iconClass": "icon-dotnet",
-                            "tags": "dotnet-aspnet",
+                            "tags": "dotnet-aspnet,hidden",
                             "version": "8.0",
                             "supports": "dotnet-aspnet,dotnet-aspnet:8.0"
                         },
